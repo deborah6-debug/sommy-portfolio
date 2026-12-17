@@ -17,7 +17,7 @@ const stats = [
   },
   { 
     label: "Uptime on live projects", 
-    value: "02"  
+    value: "03"  
   },
 ];
 
