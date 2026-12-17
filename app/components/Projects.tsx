@@ -28,7 +28,7 @@ const projects = [
     description: "A wedding invitation and RSVP management system with Google Sheets backend for guest data collection.",
     longDescription: "Built a complete wedding RSVP system for Chizoba & Onome's wedding. Guests can view event details, confirm attendance, and submit dietary preferences. Data is automatically collected in Google Sheets/Excel for easy guest list management and tracking.",
     stack: ["HTML", "CSS", "JavaScript", "Google Sheets API"],
-    image: "/wedding-project.jpeg",  // ← Already correct
+    image: "/wedding-project.jpeg",  
     link: "https://chizobaonome-omega.vercel.app/",
     github: "https://github.com/deborah6-debug/chizobaonome",
     features: [
